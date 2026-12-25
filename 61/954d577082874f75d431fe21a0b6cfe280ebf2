@@ -1,0 +1,14 @@
+bkp/__init__.py
+  h_9df9c32c3f321d 3,20-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "61954d577082874f75d431fe21a0b6cfe280ebf2",
+  "prompts": {},
+  "humans": {
+    "h_9df9c32c3f321d": {
+      "author": "Rui Chen <rui@chenrui.dev>"
+    }
+  }
+}
